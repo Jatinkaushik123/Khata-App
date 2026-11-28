@@ -1,0 +1,19 @@
+{
+  "name": "udhaardesk",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Udhaar khata for a kirana shop: frontend + Node.js backend + SQLite database",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=backend/.env --disable-warning=ExperimentalWarning backend/server.js",
+    "test": "node --disable-warning=ExperimentalWarning --test --test-timeout=15000 \"backend/test/*.test.js\"",
+    "reset-owner": "node --env-file-if-exists=backend/.env --disable-warning=ExperimentalWarning backend/tools/reset-owner.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "nodemailer": "^10.6.1"
+  }
+}

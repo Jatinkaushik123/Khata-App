@@ -1,0 +1,13 @@
+{
+  "name": "UdhaarDesk",
+  "short_name": "UdhaarDesk",
+  "description": "Kirana dukaan ka udhaar khata",
+  "start_url": "./#/",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F5F7FA",
+  "theme_color": "#9E1B32",
+  "icons": [
+    { "src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

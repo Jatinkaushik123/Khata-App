@@ -1,0 +1,7 @@
+# secrets: reCAPTCHA secret key, Gmail app password
+backend/.env
+# the database (back it up separately, never commit it)
+backend/data/
+node_modules/
+.superpowers/
+.package-lock.json
